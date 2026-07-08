@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Protected Navio Hacks participant dashboard for project URL submissions."
+    />
+    <meta name="robots" content="noindex" />
+    <title>Dashboard | Navio Hacks</title>
+    <link rel="canonical" href="https://hacks.naviopathways.com/dashboard/" />
+    <link rel="icon" type="image/png" href="../assets/Star.png" />
+    <link rel="apple-touch-icon" href="../assets/Star.png" />
+    <link rel="stylesheet" href="../styles.css" />
+  </head>
+  <body data-page="dashboard">
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="/" aria-label="Navio Hacks home">
+        <img src="../assets/logo.png" alt="Navio" />
+      </a>
+
+      <nav aria-label="Dashboard">
+        <span class="nav-user" id="nav-user-name" hidden></span>
+        <button class="nav-button" id="sign-out" type="button" hidden>Sign out</button>
+      </nav>
+    </header>
+
+    <main id="top" class="dashboard-main">
+      <section class="dashboard-loading" id="dashboard-loading" role="status">
+        <span class="star-mark" aria-hidden="true"></span>
+        <p class="eyebrow">Checking session</p>
+        <h1>Opening dashboard.</h1>
+      </section>
+
+      <div class="dashboard-content" id="dashboard-content" hidden>
+        <section class="dashboard-hero">
+          <div class="dashboard-heading">
+            <p class="eyebrow">Participant dashboard</p>
+            <h1 id="dashboard-title">Welcome back.</h1>
+            <p id="dashboard-subtitle">
+              Your Google account is connected. Add the URL for the project you
+              want reviewed for Navio Hacks.
+            </p>
+          </div>
+
+          <aside class="profile-card" aria-label="Google account profile">
+            <img id="profile-avatar" alt="" />
+            <div>
+              <strong id="profile-name">Signed in</strong>
+              <span id="profile-email"></span>
+            </div>
+          </aside>
+        </section>
+
+        <section class="dashboard-grid" aria-label="Hackathon submission">
+          <article class="submission-card">
+            <div class="section-head compact">
+              <p class="eyebrow">Submission URL</p>
+              <h2>Send your project link.</h2>
+            </div>
+
+            <form class="submission-form" id="submission-form">
+              <label for="project-url">Project URL</label>
+              <div class="input-row">
+                <input
+                  id="project-url"
+                  name="project-url"
+                  type="url"
+                  inputmode="url"
+                  autocomplete="url"
+                  placeholder="https://github.com/your-team/project"
+                  required
+                />
+                <button class="button primary" type="submit">Submit URL</button>
+              </div>
+            </form>
+            <p class="status-line" id="submission-status" role="status"></p>
+          </article>
+
+          <article class="latest-card">
+            <span class="star-mark" aria-hidden="true"></span>
+            <p class="eyebrow">Latest link</p>
+            <h2 id="latest-url-title">No URL submitted yet.</h2>
+            <a id="latest-url" href="#" target="_blank" rel="noopener noreferrer" hidden></a>
+            <span id="latest-url-time"></span>
+          </article>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>Navio Hacks</span>
+      <a href="https://www.naviopathways.com/">naviopathways.com</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="../config.js"></script>
+    <script src="../script.js"></script>
+  </body>
+</html>

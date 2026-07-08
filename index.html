@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Navio Hacks is the hackathon portal for signing in, viewing participant details, and submitting a project URL."
+    />
+    <meta property="og:title" content="Navio Hacks" />
+    <meta
+      property="og:description"
+      content="Sign in with Google to manage your Navio Hacks submission."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://hacks.naviopathways.com/" />
+    <title>Navio Hacks</title>
+    <link rel="canonical" href="https://hacks.naviopathways.com/" />
+    <link rel="icon" type="image/png" href="assets/Star.png" />
+    <link rel="apple-touch-icon" href="assets/Star.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-page="signin">
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="scroll-progress" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Navio Hacks home">
+        <img src="assets/logo.png" alt="Navio" />
+      </a>
+
+      <nav aria-label="Primary">
+        <a href="https://www.naviopathways.com/">Main site</a>
+        <a href="https://journal.naviopathways.com/">Journal</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="auth-hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Navio Hacks</p>
+          <img class="hero-logo" src="assets/logo.png" alt="Navio" />
+          <h1 class="hero-title">Navio Hacks</h1>
+          <p class="hero-text">
+            Sign in to manage your hackathon profile and submit your project URL
+            when your build is ready for review.
+          </p>
+          <div class="hero-actions">
+            <button class="button primary google-button" id="google-sign-in" type="button">
+              <span aria-hidden="true">G</span>
+              Continue with Google
+            </button>
+          </div>
+          <p class="status-line" id="auth-status" role="status"></p>
+        </div>
+
+        <aside class="summary-card portal-card" aria-label="Hackathon portal summary">
+          <span class="star-mark" aria-hidden="true"></span>
+          <p class="eyebrow">Hackathon portal</p>
+          <h2>Build, submit, ship.</h2>
+          <p>
+            Your dashboard keeps your Google account details and project link in
+            one focused place for the Navio hackathon.
+          </p>
+          <div class="portal-steps" aria-label="Portal steps">
+            <div>
+              <strong>01</strong>
+              <span>Sign in</span>
+            </div>
+            <div>
+              <strong>02</strong>
+              <span>Check profile</span>
+            </div>
+            <div>
+              <strong>03</strong>
+              <span>Submit URL</span>
+            </div>
+          </div>
+        </aside>
+      </section>
+    </main>
+
+    <footer>
+      <span>Navio Hacks</span>
+      <a href="mailto:hello@naviopathways.com">hello@naviopathways.com</a>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+    <script src="config.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
